@@ -1006,8 +1006,8 @@ window.CEL_CHATBOT_TIMELINE = window.DATA = {
     "en": "Plus: GPT-6.2, rolling out since 23/11/2026. Pro: also GPT-6 Pro."
    },
    "escolher": {
-    "pt": "Gratuito não. Pagos sim.",
-    "en": "Free: no. Paid: yes."
+    "pt": "Gratuito não: só há o botão «Pensar», e a app pode passar sozinha a um nível superior (visto numa conta gratuita, 09/12/2026). Pagos sim.",
+    "en": "Free: no. There is only the «Think» button, and the app can move to a higher level on its own (seen on a free account, 09/12/2026). Paid: yes."
    },
    "slide": {
     "pt": "Gratuito: GPT-5.6 Luna. Plus: GPT-6.2. Só os planos pagos escolhem o modelo.",
@@ -1038,8 +1038,8 @@ window.CEL_CHATBOT_TIMELINE = window.DATA = {
     "en": "AI Pro: Hydrogen and Gemini 4 Neon. Ultra: also Gemini 4 Carbon."
    },
    "escolher": {
-    "pt": "Gratuito só Auto. Pagos sim.",
-    "en": "Free: Auto only. Paid: yes."
+    "pt": "Gratuito só Auto: Hydrogen, Neon e Carbon aparecem no seletor, com cadeado (visto numa conta gratuita, 09/12/2026). Pagos sim.",
+    "en": "Free: Auto only. Hydrogen, Neon and Carbon show in the selector, locked (seen on a free account, 09/12/2026). Paid: yes."
    },
    "slide": {
     "pt": "Gratuito: Gemini 4 Hydrogen (Auto). AI Pro: também Gemini 4 Neon. Ultra: Carbon.",
@@ -1070,12 +1070,12 @@ window.CEL_CHATBOT_TIMELINE = window.DATA = {
     "en": "Not found in an official source."
    },
    "escolher": {
-    "pt": "Escolhe-se o modo (Smart, Think Deeper…). Escolher o modelo pelo nome: não encontrado em fonte oficial.",
-    "en": "You choose a mode (Smart, Think Deeper…). Choosing the model by name: not found in an official source."
+    "pt": "Não: escolhe-se o modo (Auto, Quick Response, Think Deeper) e o nome do modelo não aparece no ecrã (visto numa conta gratuita, 09/12/2026).",
+    "en": "No. You choose a mode (Auto, Quick Response, Think Deeper) and the model name is not on screen (seen on a free account, 09/12/2026)."
    },
    "slide": {
-    "pt": "Modelo atual não encontrado em fonte oficial. Escolhe-se o modo, não o modelo.",
-    "en": "Current model not found in an official source. You choose a mode, not a model."
+    "pt": "Escolhe-se o modo, não o modelo. O modelo não aparece no ecrã nem em fonte oficial.",
+    "en": "You choose a mode, not a model. The model is not on screen or in an official source."
    },
    "fontes": [
     {
@@ -1090,20 +1090,20 @@ window.CEL_CHATBOT_TIMELINE = window.DATA = {
    "chatbot": "Claude",
    "empresa": "Anthropic",
    "gratuito": {
-    "pt": "Sonnet e Haiku (os atuais são o Sonnet 5.5 e o Haiku 5.5). Qual vem por omissão: não encontrado em fonte oficial.",
-    "en": "Sonnet and Haiku (currently Sonnet 5.5 and Haiku 5.5). Which one is the default: not found in an official source."
+    "pt": "Sonnet 5.5 por omissão, com esforço Médio. Também Haiku 5.5 e Sonnet 5 (visto numa conta gratuita, 09/12/2026).",
+    "en": "Sonnet 5.5 by default, with Medium effort. Also Haiku 5.5 and Sonnet 5 (seen on a free account, 09/12/2026)."
    },
    "pago": {
     "pt": "Pro: também Opus 5.5. Fable 5.2 com limites próprios.",
     "en": "Pro: also Opus 5.5. Fable 5.2 with its own limits."
    },
    "escolher": {
-    "pt": "Sim, também no gratuito.",
-    "en": "Yes, also on the free plan."
+    "pt": "Sim, também no gratuito: Sonnet 5.5, Haiku 5.5 e Sonnet 5. Os outros pedem upgrade (visto numa conta gratuita, 09/12/2026).",
+    "en": "Yes, also on the free plan: Sonnet 5.5, Haiku 5.5 and Sonnet 5. The others ask for an upgrade (seen on a free account, 09/12/2026)."
    },
    "slide": {
-    "pt": "Gratuito: Sonnet e Haiku 5.5. Pro: também Opus 5.5. Todos escolhem o modelo.",
-    "en": "Free: Sonnet and Haiku 5.5. Pro: also Opus 5.5. Everyone can choose the model."
+    "pt": "Gratuito: Sonnet 5.5 por omissão, também Haiku 5.5. Pro: Opus 5.5. Todos escolhem o modelo.",
+    "en": "Free: Sonnet 5.5 by default, also Haiku 5.5. Pro: Opus 5.5. Everyone can choose the model."
    },
    "fontes": [
     {
@@ -1131,12 +1131,12 @@ window.CEL_CHATBOT_TIMELINE = window.DATA = {
     "en": "Not found in an official source. Mistral Medium 3.5 became the default model on 22/05/2026."
    },
    "escolher": {
-    "pt": "No Vibe Work usa o mais recente. No Vibe Code escolhe-se o modelo.",
-    "en": "Vibe Work uses the latest one. In Vibe Code you choose the model."
+    "pt": "Gratuito não: escolhe-se o modo (Rápido ou Refletir) e o nome do modelo não aparece no ecrã (visto numa conta gratuita, 09/12/2026). No Vibe Code escolhe-se o modelo.",
+    "en": "Free: no. You choose a mode (Fast or Think) and the model name is not on screen (seen on a free account, 09/12/2026). In Vibe Code you choose the model."
    },
    "slide": {
-    "pt": "Modelo não indicado pela Mistral, só «o mais recente». No Vibe Code escolhe-se o modelo.",
-    "en": "Mistral does not name the model, only «the latest». In Vibe Code you choose the model."
+    "pt": "Escolhe-se o modo (Rápido ou Refletir), não o modelo. A Mistral só diz «o mais recente».",
+    "en": "You choose a mode (Fast or Think), not a model. Mistral only says «the latest»."
    },
    "fontes": [
     {
