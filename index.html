@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chatbots · timeline</title>
+<meta name="description" content="A map of how chatbots and the models behind them evolved since ChatGPT (2022): which company makes each chatbot, its closed and open models, and what each chatbot runs today, with official sources. Updated when the tools change.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Open+Sans:wght@400;600;700&family=Roboto+Condensed:wght@600;700&family=Libre+Franklin:wght@600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/app.css">
+<link rel="stylesheet" href="assets/cel/cel-chrome.css">
+<link rel="stylesheet" href="assets/timeline.css">
+<link rel="stylesheet" href="assets/page.css">
+<link rel="icon" href="assets/cel/cel-logo-cores-icon.svg" type="image/svg+xml">
+</head>
+<body>
+<!-- CeL chrome: keep these three pieces on every page (header, .cel-layout > .cel-main + #cel-aside). -->
+<header id="cel-header"></header>
+<div class="cel-layout"><div class="cel-main">
+
+<main>
+<div class="wrap">
+  <section class="hero">
+    <div class="eyebrow" data-t="eyebrow"></div>
+    <h1 data-t="h1"></h1>
+    <p class="lead" data-t="lead"></p>
+  </section>
+
+  <section class="hoje-sec" aria-labelledby="t-hoje">
+    <h2 class="sec" id="t-hoje" data-t="hojeH"></h2>
+    <p class="muted hoje-lead" data-t="hojeLead"></p>
+    <div class="panel-card hoje-card"><table class="hoje" id="hoje"></table></div>
+    <p class="hoje-stamp" id="hoje-stamp"></p>
+  </section>
+
+  <h2 class="sec" data-t="mapH"></h2>
+  <p class="muted pt-only" data-t="ptOnly"></p>
+</div>
+
+<div class="tl">
+  <div class="wrap topo">
+    <p class="lede" id="lede"></p>
+    <p class="meta">Atualizado a <span id="atualizado"></span>. As entradas com <em>fonte</em> remetem para o anúncio oficial do fabricante. A classificação por camadas e por fios temáticos é da CeL, feita a partir de cada entrada.</p>
+  </div>
+
+<section class="quem" aria-labelledby="t-quem">
+  <div class="wrap">
+    <h2 id="t-quem">Quem é quem</h2>
+    <p>O chatbot é a aplicação que se usa. Por baixo corre um modelo, e é o modelo que escreve as respostas. A mesma empresa costuma fazer as duas coisas e, por vezes, dá-lhes o mesmo nome: Gemini é o chatbot da Google e também a família de modelos que corre por baixo dele; com o Claude e o Grok passa-se o mesmo.</p>
+    <div class="camadas" id="camadas"></div>
+    <table class="tabela" id="tabela"></table>
+    <div class="ideias" id="ideias"></div>
+  </div>
+</section>
+
+<section class="mapa" aria-labelledby="t-mapa">
+  <div class="wrap">
+    <div class="mapa-cab">
+      <h2 id="t-mapa">O mapa</h2>
+      <div class="fios" id="fios" role="radiogroup" aria-label="Fio temático"></div>
+    </div>
+    <p class="manchete" id="manchete" aria-live="polite"></p>
+    <div class="legenda" id="legenda" role="group" aria-labelledby="l-leg"><span class="lbl" id="l-leg">Camadas</span></div>
+    <p class="deslize" aria-hidden="true">Deslize o mapa para recuar até 2022.</p>
+  </div>
+  <p class="sr" id="mapa-desc">Mapa com uma linha por empresa e uma coluna por trimestre. Cada ponto é um marco: quadrado para o chatbot, círculo cheio para um modelo fechado, anel para um modelo aberto. Use as setas para percorrer o mapa e Enter para ver o que aconteceu nesse trimestre.</p>
+  <div class="mapa-scroll" id="mapa-scroll">
+    <div class="grelha entra" id="grelha" role="group" aria-labelledby="t-mapa" aria-describedby="mapa-desc"></div>
+  </div>
+  <div class="wrap"><div class="detalhe" id="detalhe" aria-live="polite"></div></div>
+</section>
+
+<section class="percurso" id="percurso" aria-labelledby="t-percurso" tabindex="-1">
+  <div class="wrap percurso-cab"><h2 id="t-percurso">O percurso, trimestre a trimestre</h2></div>
+  <div class="barra">
+    <div class="wrap barra-in">
+      <nav class="regua" id="regua" aria-label="Ir para trimestre"></nav>
+      <details class="filtros" id="filtros">
+        <summary>Filtrar <span id="nfiltro"></span></summary>
+        <div class="filtros-painel">
+          <p class="f-lbl" id="l-emp">Empresas</p>
+          <div class="chips" id="chips" role="group" aria-labelledby="l-emp"></div>
+          <p class="f-lbl" id="l-cam">Camadas</p>
+          <div class="chips" id="tipos" role="group" aria-labelledby="l-cam"></div>
+          <div class="f-acoes">
+            <button class="lig" id="todos" type="button">Mostrar todos</button>
+            <button class="lig" id="nenhum" type="button">Limpar</button>
+          </div>
+        </div>
+      </details>
+    </div>
+  </div>
+  <div class="wrap" id="cronica"></div>
+</section>
+
+</div>
+
+<div class="wrap">
+  <footer class="site">
+    <p data-t="foot"></p>
+  </footer>
+</div>
+</main>
+
+</div><aside id="cel-aside"></aside></div>
+
+<script src="assets/cel/tool.js"></script>
+<script src="data/timeline.js"></script>
+<script src="assets/app.js"></script>
+<script src="assets/page.js"></script>
+<script src="assets/timeline-app.js"></script>
+<script src="assets/cel/cel-chrome.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* Page-specific styles: the «today» table and the joins between the CeL template and the timeline. */
+.hoje-lead { margin: -6px 0 14px; max-width: 760px; }
+.hoje-card { padding: 0; overflow: hidden; }
+table.hoje { width: 100%; border-collapse: collapse; font-size: 15px; }
+.hoje thead th { text-align: left; font-size: 12.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--ink2); padding: 12px 14px; border-bottom: 1px solid var(--grid); }
+.hoje tbody th, .hoje td { text-align: left; vertical-align: top; padding: 14px; border-bottom: 1px solid var(--grid); }
+.hoje tbody tr:last-child th, .hoje tbody tr:last-child td { border-bottom: 0; }
+.hoje tbody th b { display: block; font-size: 17px; }
+.hoje tbody th span { display: block; font-size: 13px; color: var(--ink2); font-weight: 400; }
+.hoje td.src details { margin-bottom: 6px; }
+.hoje td.src summary { cursor: pointer; color: var(--point); font-size: 14px; }
+.hoje td.src blockquote { margin: 6px 0 4px; padding-left: 10px; border-left: 3px solid var(--grid); color: var(--ink2); font-size: 13.5px; }
+.hoje td.src a { font-size: 12.5px; word-break: break-all; }
+.hoje-stamp { font-size: 13.5px; color: var(--ink2); margin: 10px 0 0; }
+.pt-only { margin: -6px 0 0; }
+@media (max-width: 760px) {
+  .hoje thead { display: none; }
+  .hoje, .hoje tbody, .hoje tr, .hoje tbody th, .hoje td { display: block; width: 100%; }
+  .hoje tr { border-bottom: 1px solid var(--grid); padding: 6px 0; }
+  .hoje tbody th, .hoje td { border-bottom: 0; padding: 6px 16px; }
+  .hoje td::before { content: attr(data-l); display: block; font-size: 11.5px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; color: var(--ink3); }
+}
+/* The timeline sits inside the CeL main column: no second gutter, and its sticky bar goes below the CeL header. */
+.tl { margin-top: 18px; }
+.tl .wrap { max-width: 1180px; padding: 0 16px; }
+@media (min-width: 720px) { .tl .wrap { padding: 0 28px; } }
+.tl .topo { padding-top: 8px; padding-bottom: 20px; }
+.tl .barra { top: 64px; }
+.tl .trim-cab { top: calc(var(--barra-h, 80px) + 88px); }

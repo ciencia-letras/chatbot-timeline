@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+# GENERATED from cel-tool.json. Copyright (c) 2026 Ciência e Letras — Formação Especializada, Lda.
+message: "If you use this tool, please cite it as below. Se usar esta ferramenta, cite-a como indicado abaixo."
+type: software
+title: "How chatbots evolved"
+abstract: "A map of how chatbots and the models behind them evolved since ChatGPT (2022): which company makes each chatbot, its closed and open models, and what each chatbot runs today, with official sources. Updated when the tools change."
+authors:
+  - given-names: "Hélder"
+    family-names: "Palheira"
+    orcid: "https://orcid.org/0009-0009-4305-5136"
+    affiliation: "Ciência e Letras — Formação Especializada, Lda."
+version: "1.0.0"
+date-released: 2026-12-09
+url: "https://ciencia-letras.github.io/chatbot-timeline/"
+repository-code: "https://github.com/ciencia-letras/chatbot-timeline"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - "generative AI"
+  - "chatbots"
+  - "large language models"
+  - "open models"
+  - "AI literacy"
+  - "open educational resources"

@@ -1,0 +1,52 @@
+{
+  "title": "How chatbots evolved",
+  "upload_type": "software",
+  "description": "<p>A map of how chatbots and the models behind them evolved since ChatGPT (2022): which company makes each chatbot, its closed and open models, and what each chatbot runs today, with official sources. Updated when the tools change.</p><p>Live tool: <a href=\"https://ciencia-letras.github.io/chatbot-timeline/\">https://ciencia-letras.github.io/chatbot-timeline/</a></p><p>Code under the MIT licence; content under CC BY 4.0. Any institution may use, adapt and share it, as long as it cites the tool.</p><p>Models and names change often. Check the date of each entry.</p>",
+  "creators": [
+    {
+      "name": "Palheira, Hélder",
+      "affiliation": "Ciência e Letras — Formação Especializada, Lda.",
+      "orcid": "0009-0009-4305-5136"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "generative AI",
+    "chatbots",
+    "large language models",
+    "open models",
+    "AI literacy",
+    "open educational resources"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://ciencia-letras.github.io/chatbot-timeline/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://ciencia-letras.github.io/",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "https://zenodo.org/communities/ciencia-letras",
+      "relation": "isPartOf",
+      "resource_type": "other"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Ciência e Letras — Formação Especializada, Lda.",
+      "type": "RightsHolder"
+    }
+  ],
+  "notes": "Copyright © 2026 Ciência e Letras — Formação Especializada, Lda. Author: Hélder Palheira.",
+  "communities": [
+    {
+      "identifier": "ciencia-letras"
+    }
+  ]
+}

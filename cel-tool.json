@@ -1,0 +1,58 @@
+{
+  "version": "1.0.0",
+  "org": "ciencia-letras",
+  "copyright": "Ciência e Letras — Formação Especializada, Lda.",
+  "publisher": "Ciência e Letras",
+  "place": "Porto",
+  "community": "ciencia-letras",
+  "lab": {
+    "en": "https://ciencia-letras.github.io/#resources",
+    "pt": "https://ciencia-letras.github.io/pt/#resources"
+  },
+  "licences": {
+    "code": "MIT",
+    "content": "CC BY 4.0"
+  },
+  "type": "tool",
+  "area": "ai",
+  "language": "PT/EN",
+  "course": null,
+  "courseIds": [],
+  "disclaimer": {
+    "en": "Models and names change often. Check the date of each entry.",
+    "pt": "Os modelos e os nomes mudam muitas vezes. Veja a data de cada entrada."
+  },
+  "keywords": [
+    "generative AI",
+    "chatbots",
+    "large language models",
+    "open models",
+    "AI literacy",
+    "open educational resources"
+  ],
+  "doi": null,
+  "conceptDoi": null,
+  "contentScope": "texts, interface copy and data files",
+  "slug": "chatbot-timeline",
+  "title": {
+    "en": "How chatbots evolved",
+    "pt": "A evolução dos chatbots"
+  },
+  "short": {
+    "en": "Chatbots · timeline",
+    "pt": "Chatbots · cronologia"
+  },
+  "description": {
+    "en": "A map of how chatbots and the models behind them evolved since ChatGPT (2022): which company makes each chatbot, its closed and open models, and what each chatbot runs today, with official sources. Updated when the tools change.",
+    "pt": "Um mapa da evolução dos chatbots e dos modelos por trás deles desde o ChatGPT (2022): que empresa faz cada chatbot, os seus modelos fechados e abertos, e o que cada chatbot usa hoje, com fontes oficiais. Atualizado quando as ferramentas mudam."
+  },
+  "authors": [
+    {
+      "given": "Hélder",
+      "family": "Palheira",
+      "affiliation": "Ciência e Letras — Formação Especializada, Lda.",
+      "orcid": "0009-0009-4305-5136"
+    }
+  ],
+  "released": "2026-12-09"
+}
