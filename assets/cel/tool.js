@@ -26,8 +26,8 @@ window.CEL_TOOL = {
   "place": "Porto",
   "url": "https://ciencia-letras.github.io/chatbot-timeline/",
   "repo": "https://github.com/ciencia-letras/chatbot-timeline",
-  "doi": null,
-  "conceptDoi": null,
+  "doi": "10.5281/zenodo.25018386",
+  "conceptDoi": "10.5281/zenodo.25018385",
   "lab": {
     "en": "https://ciencia-letras.github.io/#resources",
     "pt": "https://ciencia-letras.github.io/pt/#resources"

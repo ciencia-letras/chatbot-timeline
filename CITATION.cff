@@ -11,7 +11,15 @@ authors:
     affiliation: "Ciência e Letras — Formação Especializada, Lda."
 version: "1.0.0"
 date-released: 2026-12-09
+doi: 10.5281/zenodo.25018386
 url: "https://ciencia-letras.github.io/chatbot-timeline/"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25018386
+    description: "This version (v1.0.0)"
+  - type: doi
+    value: 10.5281/zenodo.25018385
+    description: "All versions"
 repository-code: "https://github.com/ciencia-letras/chatbot-timeline"
 license:
   - MIT
